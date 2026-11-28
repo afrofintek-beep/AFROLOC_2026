@@ -1,3 +1,4 @@
+import { njilaMapPrefix } from "../../lib/njilaMapPrefix";
 import { useEffect, useMemo, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { AttributionControl, MapContainer, TileLayer, Marker, useMap } from "react-leaflet";
@@ -61,7 +62,7 @@ export function IdentitiesMapScreen() {
           attributionControl={false}
           style={{ position: "absolute", inset: 0, background: "#E9E0D1" }}
         >
-          <AttributionControl prefix="<strong>Nzila Maps</strong>" />
+          <AttributionControl prefix={njilaMapPrefix} />
           <TileLayer url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png" maxZoom={19} attribution={'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'} />
           {items.map((a) => (
             <Marker key={a.id} position={[a.lat, a.lng]} icon={pinFor(a.status)} eventHandlers={{ click: () => navigate("/detail") }} />
