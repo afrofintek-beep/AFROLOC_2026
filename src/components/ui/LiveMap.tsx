@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import { MapContainer, TileLayer, Circle, Rectangle, Marker, useMap } from "react-leaflet";
+import { AttributionControl, MapContainer, TileLayer, Circle, Rectangle, Marker, useMap } from "react-leaflet";
 import L from "leaflet";
 import "leaflet/dist/leaflet.css";
 import type { QgsqGeoCell } from "../../lib/qgsq";
@@ -48,7 +48,8 @@ export function LiveMap({
         attributionControl={false}
         style={{ height: "100%", width: "100%", background: "#E9E0D1" }}
       >
-        <TileLayer url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png" maxZoom={19} />
+        <AttributionControl prefix="<strong>Nzila Maps</strong>" />
+        <TileLayer url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png" maxZoom={19} attribution={'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'} />
         {accuracy > 0 && (
           <Circle
             center={[lat, lng]}

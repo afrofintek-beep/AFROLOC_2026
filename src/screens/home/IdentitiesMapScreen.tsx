@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { MapContainer, TileLayer, Marker, useMap } from "react-leaflet";
+import { AttributionControl, MapContainer, TileLayer, Marker, useMap } from "react-leaflet";
 import L from "leaflet";
 import "leaflet/dist/leaflet.css";
 import { PhoneChrome } from "../../components/ui/PhoneChrome";
@@ -61,7 +61,8 @@ export function IdentitiesMapScreen() {
           attributionControl={false}
           style={{ position: "absolute", inset: 0, background: "#E9E0D1" }}
         >
-          <TileLayer url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png" maxZoom={19} />
+          <AttributionControl prefix="<strong>Nzila Maps</strong>" />
+          <TileLayer url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png" maxZoom={19} attribution={'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'} />
           {items.map((a) => (
             <Marker key={a.id} position={[a.lat, a.lng]} icon={pinFor(a.status)} eventHandlers={{ click: () => navigate("/detail") }} />
           ))}
