@@ -1,3 +1,4 @@
+import { njilaMapPrefix } from "../../lib/njilaMapPrefix";
 import { useEffect } from "react";
 import { AttributionControl, MapContainer, TileLayer, Circle, Rectangle, Marker, useMap } from "react-leaflet";
 import L from "leaflet";
@@ -48,7 +49,7 @@ export function LiveMap({
         attributionControl={false}
         style={{ height: "100%", width: "100%", background: "#E9E0D1" }}
       >
-        <AttributionControl prefix="<strong>Nzila Maps</strong>" />
+        <AttributionControl prefix={njilaMapPrefix} />
         <TileLayer url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png" maxZoom={19} attribution={'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'} />
         {accuracy > 0 && (
           <Circle
