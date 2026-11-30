@@ -7,6 +7,12 @@ vi.mock('react-leaflet',()=>{
  const Wrapper=({children}:any)=><div>{children}</div>;
  return {MapContainer:({children,center}:any)=><div data-map={JSON.stringify(center)}>{children}</div>,TileLayer:()=>null,ZoomControl:()=>null,CircleMarker:Wrapper,Tooltip:Wrapper,LayersControl:Object.assign(Wrapper,{BaseLayer:({name,children}:any)=><div>{name}{children}</div>})};
 });
+vi.mock('../src/yamilook-experience/TemporaryAddressMap',()=>({
+ TemporaryAddressMap:({onConfirm,onCancel}:{onConfirm:(point:{latitude:number;longitude:number})=>void;onCancel:()=>void})=><>
+  <button type="button" onClick={onCancel}>Cancelar</button>
+  <button type="button" onClick={()=>onConfirm({latitude:-8.93,longitude:13.21})}>Confirmar este ponto</button>
+ </>,
+}));
 let root:Root,host:HTMLDivElement,parentFrame:HTMLIFrameElement;
 beforeEach(()=>{vi.clearAllMocks();vi.stubGlobal('IS_REACT_ACT_ENVIRONMENT',true);parentFrame=document.createElement('iframe');document.body.append(parentFrame);vi.stubGlobal('parent',parentFrame.contentWindow);host=document.createElement('div');document.body.append(host);root=createRoot(host)});
 afterEach(()=>{act(()=>root.unmount());host.remove();parentFrame.remove();vi.unstubAllGlobals()});
@@ -44,4 +50,39 @@ it('opens a saved map from the trusted parent and keeps administration collapsed
  expect(host.querySelector('[data-map]')).toBeNull();
  await act(async()=>window.dispatchEvent(new MessageEvent('message',{origin:YAMILOOK_ORIGIN,source:window.parent,data})));
  expect(host.querySelector('[data-map]')).not.toBeNull();expect(request).toHaveBeenCalledWith('position',{id:'saved'});
+});
+
+
+it('saves a confirmed map point through the bridge after form validation and consent',async()=>{
+ vi.mocked(request).mockResolvedValueOnce({divisions:[
+  {level:1,code:'AO-LDA',name:'Luanda',parent_code:null},
+  {level:2,code:'AO-LDA-TAL',name:'Talatona',parent_code:'AO-LDA'},
+  {level:3,code:'AO-LDA-TAL-BEN',name:'Benfica',parent_code:'AO-LDA-TAL'},
+ ]});
+ await act(async()=>root.render(<YamilookExperience/>));
+ const selects=host.querySelectorAll('form select');
+ for(const [index,code] of ['AO-LDA','AO-LDA-TAL','AO-LDA-TAL-BEN'].entries()){
+  await act(async()=>{selects[index].value=code;selects[index].dispatchEvent(new Event('change',{bubbles:true}));});
+ }
+ const create=Array.from(host.querySelectorAll('button')).find(button=>button.textContent==='Criar endereço')!;
+ expect(create.type).toBe('button');
+ await click('Escolher no mapa');
+ await click('Cancelar');
+ expect(create.disabled).toBe(true);
+ await click('Escolher no mapa');
+ await click('Confirmar este ponto');
+ expect(create.disabled).toBe(true);
+ await act(async()=>host.querySelector<HTMLInputElement>('form input[type="checkbox"]')!.click());
+ await click('Criar endereço');
+ expect(request).not.toHaveBeenCalledWith('create',expect.anything());
+ const neighborhood=host.querySelectorAll<HTMLInputElement>('form input')[1];
+ await act(async()=>{
+  Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value')!.set!.call(neighborhood,'Lar do Patriota');
+  neighborhood.dispatchEvent(new Event('input',{bubbles:true}));
+ });
+ await click('Criar endereço');
+ expect(request).toHaveBeenCalledWith('create',expect.objectContaining({
+  label:'Casa',province:'AO-LDA',municipality:'AO-LDA-TAL',commune:'AO-LDA-TAL-BEN',
+  neighborhood:'Lar do Patriota',consent:true,latitude:-8.93,longitude:13.21,
+ }));
 });

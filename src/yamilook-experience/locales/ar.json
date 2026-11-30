@@ -49,7 +49,6 @@
   "Este endereço temporário expira em {{date}} (hora de Angola).": "تنتهي صلاحية هذا العنوان المؤقت في {{date}} (بتوقيت أنغولا).",
   "Este endereço temporário expirou em {{date}} (hora de Angola).": "انتهت صلاحية هذا العنوان المؤقت في {{date}} (بتوقيت أنغولا).",
   "Este prazo refere-se ao endereço temporário. As autorizações de acesso têm prazos próprios.": "تخص هذه المدة العنوان المؤقت. لأذونات الوصول مدد صلاحية مستقلة.",
-  "Faça o registo quando estiver no local.": "سجّل عندما تكون في المكان.",
   "Fundamentação": "المبرر",
   "Gerir endereço": "إدارة العنوان",
   "Gestão de endereços": "إدارة العناوين",
@@ -115,5 +114,15 @@
   "Voltar aos meus endereços": "العودة إلى عناويني",
   "Volte a entrar na Yamilook.": "سجّل الدخول إلى Yamilook مجدداً.",
   "Área administrativa": "منطقة الإدارة",
-  "Área administrativa · Revisão de endereços": "منطقة الإدارة · مراجعة العناوين"
+  "Área administrativa · Revisão de endereços": "منطقة الإدارة · مراجعة العناوين",
+  "Escolher no mapa": "الاختيار على الخريطة",
+  "Use a sua localização ou escolha o ponto no mapa.": "استخدم موقعك أو اختر نقطة على الخريطة.",
+  "Mapa NJILA para escolher a localização": "خريطة NJILA لاختيار الموقع",
+  "Arraste o mapa ou toque num ponto para o colocar sob a mira.": "اسحب الخريطة أو اضغط على نقطة لوضعها تحت مؤشر التصويب.",
+  "Não foi possível carregar o mapa. Experimente a outra vista.": "تعذّر تحميل الخريطة. جرّب العرض الآخر.",
+  "A carregar o mapa…": "جارٍ تحميل الخريطة…",
+  "Aproxime o mapa para confirmar o ponto.": "كبّر الخريطة لتأكيد النقطة.",
+  "Escolha um ponto em Angola.": "اختر نقطة في أنغولا.",
+  "Cancelar": "إلغاء",
+  "Confirmar este ponto": "تأكيد هذه النقطة"
 }

@@ -49,7 +49,6 @@
   "Este endereço temporário expira em {{date}} (hora de Angola).": "Kero yenguva pfupi iyi inopera pa {{date}} (nguva yeAngola).",
   "Este endereço temporário expirou em {{date}} (hora de Angola).": "Kero yenguva pfupi iyi yakapera pa {{date}} (nguva yeAngola).",
   "Este prazo refere-se ao endereço temporário. As autorizações de acesso têm prazos próprios.": "Nguva iyi ndeyekero yenguva pfupi. Mvumo dzekuwana dzine nguva dzadzo.",
-  "Faça o registo quando estiver no local.": "Nyoresa paunenge uri panzvimbo yacho.",
   "Fundamentação": "Chikonzero",
   "Gerir endereço": "Gadzirisa kero",
   "Gestão de endereços": "Kutarisira makero",
@@ -115,5 +114,15 @@
   "Voltar aos meus endereços": "Dzokera kumakero angu",
   "Volte a entrar na Yamilook.": "Pinda muYamilook zvakare.",
   "Área administrativa": "Nzvimbo yekutonga",
-  "Área administrativa · Revisão de endereços": "Nzvimbo yekutonga · Ongororo yemakero"
+  "Área administrativa · Revisão de endereços": "Nzvimbo yekutonga · Ongororo yemakero",
+  "Escolher no mapa": "Sarudza pamepu",
+  "Use a sua localização ou escolha o ponto no mapa.": "Shandisa pauri kana sarudza nzvimbo pamepu.",
+  "Mapa NJILA para escolher a localização": "Mepu yeNJILA yekusarudza nzvimbo",
+  "Arraste o mapa ou toque num ponto para o colocar sob a mira.": "Dhonza mepu kana kubaya nzvimbo kuti iuye pasi pechiratidzo chepakati.",
+  "Não foi possível carregar o mapa. Experimente a outra vista.": "Mepu haina kukwanisa kuvhurwa. Edza imwe nzira yekuiona.",
+  "A carregar o mapa…": "Mepu iri kuvhurwa…",
+  "Aproxime o mapa para confirmar o ponto.": "Swededza mepu kuti usimbise nzvimbo.",
+  "Escolha um ponto em Angola.": "Sarudza nzvimbo iri muAngola.",
+  "Cancelar": "Kanzura",
+  "Confirmar este ponto": "Simbisa nzvimbo iyi"
 }
