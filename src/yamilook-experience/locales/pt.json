@@ -49,7 +49,6 @@
   "Este endereço temporário expira em {{date}} (hora de Angola).": "Este endereço temporário expira em {{date}} (hora de Angola).",
   "Este endereço temporário expirou em {{date}} (hora de Angola).": "Este endereço temporário expirou em {{date}} (hora de Angola).",
   "Este prazo refere-se ao endereço temporário. As autorizações de acesso têm prazos próprios.": "Este prazo refere-se ao endereço temporário. As autorizações de acesso têm prazos próprios.",
-  "Faça o registo quando estiver no local.": "Faça o registo quando estiver no local.",
   "Fundamentação": "Fundamentação",
   "Gerir endereço": "Gerir endereço",
   "Gestão de endereços": "Gestão de endereços",
@@ -115,5 +114,15 @@
   "Voltar aos meus endereços": "Voltar aos meus endereços",
   "Volte a entrar na Yamilook.": "Volte a entrar na Yamilook.",
   "Área administrativa": "Área administrativa",
-  "Área administrativa · Revisão de endereços": "Área administrativa · Revisão de endereços"
+  "Área administrativa · Revisão de endereços": "Área administrativa · Revisão de endereços",
+  "Escolher no mapa": "Escolher no mapa",
+  "Use a sua localização ou escolha o ponto no mapa.": "Use a sua localização ou escolha o ponto no mapa.",
+  "Mapa NJILA para escolher a localização": "Mapa NJILA para escolher a localização",
+  "Arraste o mapa ou toque num ponto para o colocar sob a mira.": "Arraste o mapa ou toque num ponto para o colocar sob a mira.",
+  "Não foi possível carregar o mapa. Experimente a outra vista.": "Não foi possível carregar o mapa. Experimente a outra vista.",
+  "A carregar o mapa…": "A carregar o mapa…",
+  "Aproxime o mapa para confirmar o ponto.": "Aproxime o mapa para confirmar o ponto.",
+  "Escolha um ponto em Angola.": "Escolha um ponto em Angola.",
+  "Cancelar": "Cancelar",
+  "Confirmar este ponto": "Confirmar este ponto"
 }

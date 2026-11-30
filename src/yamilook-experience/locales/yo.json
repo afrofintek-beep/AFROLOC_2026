@@ -49,7 +49,6 @@
   "Este endereço temporário expira em {{date}} (hora de Angola).": "Àdírẹ́sì ìgbà díẹ̀ yìí máa parí ní {{date}} (àkókò Angola).",
   "Este endereço temporário expirou em {{date}} (hora de Angola).": "Àdírẹ́sì ìgbà díẹ̀ yìí parí ní {{date}} (àkókò Angola).",
   "Este prazo refere-se ao endereço temporário. As autorizações de acesso têm prazos próprios.": "Àkókò yìí jẹ́ ti àdírẹ́sì ìgbà díẹ̀. Àwọn àṣẹ wíwọlé ní àkókò tiwọn.",
-  "Faça o registo quando estiver no local.": "Forúkọsílẹ̀ nígbà tí o bá wà ní ibi náà.",
   "Fundamentação": "Ìdí",
   "Gerir endereço": "Ṣàkóso àdírẹ́sì",
   "Gestão de endereços": "Ìṣàkóso àdírẹ́sì",
@@ -115,5 +114,15 @@
   "Voltar aos meus endereços": "Padà sí àwọn àdírẹ́sì mi",
   "Volte a entrar na Yamilook.": "Wọlé sí Yamilook lẹ́ẹ̀kan sí i.",
   "Área administrativa": "Agbègbè ìṣàkóso",
-  "Área administrativa · Revisão de endereços": "Agbègbè ìṣàkóso · Àyẹ̀wò àdírẹ́sì"
+  "Área administrativa · Revisão de endereços": "Agbègbè ìṣàkóso · Àyẹ̀wò àdírẹ́sì",
+  "Escolher no mapa": "Yan lórí máàpù",
+  "Use a sua localização ou escolha o ponto no mapa.": "Lo ibi tí o wà tàbí yan ibi kan lórí máàpù.",
+  "Mapa NJILA para escolher a localização": "Máàpù NJILA fún yíyan ibi",
+  "Arraste o mapa ou toque num ponto para o colocar sob a mira.": "Fa máàpù náà tàbí tẹ ibi kan láti mú un wá sí àmì àárín.",
+  "Não foi possível carregar o mapa. Experimente a outra vista.": "Máàpù náà kò lè ṣí. Gbìyànjú ìwò míì.",
+  "A carregar o mapa…": "Máàpù ń ṣí…",
+  "Aproxime o mapa para confirmar o ponto.": "Sun máàpù náà mọ́ra láti fìdí ibi náà múlẹ̀.",
+  "Escolha um ponto em Angola.": "Yan ibi kan ní Angola.",
+  "Cancelar": "Fagilé",
+  "Confirmar este ponto": "Fìdí ibi yìí múlẹ̀"
 }

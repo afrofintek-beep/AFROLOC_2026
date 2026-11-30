@@ -49,7 +49,6 @@
   "Este endereço temporário expira em {{date}} (hora de Angola).": "Anwani hii ya muda inaisha {{date}} (saa za Angola).",
   "Este endereço temporário expirou em {{date}} (hora de Angola).": "Anwani hii ya muda iliisha {{date}} (saa za Angola).",
   "Este prazo refere-se ao endereço temporário. As autorizações de acesso têm prazos próprios.": "Kipindi hiki kinahusu anwani ya muda. Ruhusa za ufikiaji zina vipindi vyake vya uhalali.",
-  "Faça o registo quando estiver no local.": "Jisajili ukiwa katika eneo hilo.",
   "Fundamentação": "Sababu",
   "Gerir endereço": "Simamia anwani",
   "Gestão de endereços": "Usimamizi wa anwani",
@@ -115,5 +114,15 @@
   "Voltar aos meus endereços": "Rudi kwenye anwani zangu",
   "Volte a entrar na Yamilook.": "Ingia Yamilook tena.",
   "Área administrativa": "Eneo la usimamizi",
-  "Área administrativa · Revisão de endereços": "Eneo la usimamizi · Ukaguzi wa anwani"
+  "Área administrativa · Revisão de endereços": "Eneo la usimamizi · Ukaguzi wa anwani",
+  "Escolher no mapa": "Chagua kwenye ramani",
+  "Use a sua localização ou escolha o ponto no mapa.": "Tumia mahali ulipo au chagua sehemu kwenye ramani.",
+  "Mapa NJILA para escolher a localização": "Ramani ya NJILA ya kuchagua mahali",
+  "Arraste o mapa ou toque num ponto para o colocar sob a mira.": "Buruta ramani au gusa sehemu ili kuiweka chini ya alama ya katikati.",
+  "Não foi possível carregar o mapa. Experimente a outra vista.": "Ramani haikuweza kupakiwa. Jaribu mwonekano mwingine.",
+  "A carregar o mapa…": "Ramani inapakiwa…",
+  "Aproxime o mapa para confirmar o ponto.": "Kuza ramani ili kuthibitisha sehemu.",
+  "Escolha um ponto em Angola.": "Chagua sehemu nchini Angola.",
+  "Cancelar": "Ghairi",
+  "Confirmar este ponto": "Thibitisha sehemu hii"
 }

@@ -1,6 +1,7 @@
 import {t,locale} from './i18n';
 import {useEffect,useState} from 'react';
-import {MapContainer,TileLayer,LayersControl,CircleMarker,Tooltip,ZoomControl} from 'react-leaflet';
+import {MapContainer,CircleMarker,Tooltip} from 'react-leaflet';
+import {AddressMapLayers} from './AddressMapLayers';
 import 'leaflet/dist/leaflet.css';
 import {NJILA_ORIGIN,request} from './bridge';
 type Position={point:{lat:number;lon:number};expiresAt:string;label?:string;code?:string};
@@ -42,10 +43,7 @@ export function OwnerMap({id,onClose}:{id:string;onClose:()=>void}){
   <p role="status">{t(message)}</p>
   {position&&<div style={{borderRadius:14,overflow:'hidden',isolation:'isolate',border:'1px solid #777'}}>
    <MapContainer key={`${id}:${expanded}:${position.point.lat}:${position.point.lon}`} center={[position.point.lat,position.point.lon]} zoom={18} zoomControl={false} maxZoom={19} scrollWheelZoom={false} style={{height:expanded?'65dvh':360,width:'100%'}} aria-label={t("Localização do endereço AFROLOC")}>
-    <ZoomControl zoomInTitle={t('Aproximar')} zoomOutTitle={t('Afastar')}/><LayersControl position="topright" collapsed={false}>
-     <LayersControl.BaseLayer checked name={t('Mapa')}><TileLayer url="https://tile.openstreetmap.org/{z}/{x}/{y}.png" maxZoom={19} attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'/></LayersControl.BaseLayer>
-     <LayersControl.BaseLayer name={t('Satélite')}><TileLayer url="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}" maxZoom={19} attribution="Tiles &copy; Esri — Esri, Maxar, Earthstar Geographics, GIS User Community"/></LayersControl.BaseLayer>
-    </LayersControl>
+    <AddressMapLayers/>
     <CircleMarker center={[position.point.lat,position.point.lon]} radius={12} eventHandlers={{click:()=>void openCard()}} pathOptions={{color:'#fff',weight:3,fillColor:'#d2aa2e',fillOpacity:1}}><Tooltip interactive><button type="button" disabled={opening} onClick={()=>void openCard()}>{t("Ver cartão AFROLOC")}</button></Tooltip></CircleMarker>
    </MapContainer>
   </div>}

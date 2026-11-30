@@ -49,7 +49,6 @@
   "Este endereço temporário expira em {{date}} (hora de Angola).": "Cette adresse temporaire expire le {{date}} (heure d’Angola).",
   "Este endereço temporário expirou em {{date}} (hora de Angola).": "Cette adresse temporaire a expiré le {{date}} (heure d’Angola).",
   "Este prazo refere-se ao endereço temporário. As autorizações de acesso têm prazos próprios.": "Cette durée concerne l’adresse temporaire. Les autorisations d’accès ont leurs propres durées de validité.",
-  "Faça o registo quando estiver no local.": "Effectuez l’enregistrement lorsque vous êtes sur place.",
   "Fundamentação": "Motif",
   "Gerir endereço": "Gérer l’adresse",
   "Gestão de endereços": "Gestion des adresses",
@@ -115,5 +114,15 @@
   "Voltar aos meus endereços": "Retour à mes adresses",
   "Volte a entrar na Yamilook.": "Reconnectez-vous à Yamilook.",
   "Área administrativa": "Espace d’administration",
-  "Área administrativa · Revisão de endereços": "Espace d’administration · Vérification des adresses"
+  "Área administrativa · Revisão de endereços": "Espace d’administration · Vérification des adresses",
+  "Escolher no mapa": "Choisir sur la carte",
+  "Use a sua localização ou escolha o ponto no mapa.": "Utilisez votre position ou choisissez un point sur la carte.",
+  "Mapa NJILA para escolher a localização": "Carte NJILA pour choisir un emplacement",
+  "Arraste o mapa ou toque num ponto para o colocar sob a mira.": "Déplacez la carte ou touchez un point pour le placer sous le viseur.",
+  "Não foi possível carregar o mapa. Experimente a outra vista.": "Impossible de charger la carte. Essayez l’autre vue.",
+  "A carregar o mapa…": "Chargement de la carte…",
+  "Aproxime o mapa para confirmar o ponto.": "Zoomez pour confirmer le point.",
+  "Escolha um ponto em Angola.": "Choisissez un point en Angola.",
+  "Cancelar": "Annuler",
+  "Confirmar este ponto": "Confirmer ce point"
 }

@@ -11,10 +11,10 @@
 .xp-owner-map details summary { min-height: 32px; cursor: pointer; }
 
 /* Keep Leaflet controls compact despite the surrounding form styles. */
-.xp-owner-map .leaflet-control-layers label { display:block; font:14px/1.7 Inter,Arial,sans-serif; }
-.xp-owner-map .leaflet-control-layers input { width:auto; padding:0; margin:0 5px 0 0; }
-.xp-owner-map .leaflet-control-layers { color:#222; background:#fff; }
-.xp-owner-map .leaflet-control-zoom a { color:#111; background:#fff; }
+:is(.xp-owner-map,.xp-temporary-map) .leaflet-control-layers label { display:block; font:14px/1.7 Inter,Arial,sans-serif; }
+:is(.xp-owner-map,.xp-temporary-map) .leaflet-control-layers input { width:auto; padding:0; margin:0 5px 0 0; }
+:is(.xp-owner-map,.xp-temporary-map) .leaflet-control-layers { color:#222; background:#fff; }
+:is(.xp-owner-map,.xp-temporary-map) .leaflet-control-zoom a { color:#111; background:#fff; }
 
 .xp-address-manager { padding:0 14px; }
 .xp-address-manager .xp-header { padding:14px 0; font-size:14px; }
@@ -24,3 +24,11 @@
 .xp-address-manager .xp-card { margin:14px 0; padding:16px; }
 .xp-address-manager summary { font:600 15px/1.5 Inter,Arial,sans-serif; padding:4px 0; }
 .xp-address-manager button { max-width:100%; white-space:normal; }
+
+.xp-location-buttons { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr)); gap:8px; }
+.xp-temporary-map { min-width:0; }
+.xp-temporary-map > p { margin:8px 0; font-size:14px; }
+.xp-temporary-map-canvas { position:relative; isolation:isolate; overflow:hidden; border:1px solid #cbbb9f; border-radius:12px; margin-bottom:8px; }
+.xp-temporary-map-canvas .leaflet-container { width:100%; height:clamp(260px,45dvh,380px); direction:ltr; }
+.xp-temporary-map-crosshair { position:absolute; z-index:450; top:50%; left:50%; width:26px; height:26px; border:2px solid #fff; outline:2px solid #30281e; border-radius:50%; transform:translate(-50%,-50%); pointer-events:none; }
+.xp-temporary-map-crosshair::after { content:''; position:absolute; inset:7px; border-radius:50%; background:#30281e; outline:1px solid #fff; }

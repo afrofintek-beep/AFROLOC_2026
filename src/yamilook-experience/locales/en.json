@@ -49,7 +49,6 @@
   "Este endereço temporário expira em {{date}} (hora de Angola).": "This temporary address expires on {{date}} (Angola time).",
   "Este endereço temporário expirou em {{date}} (hora de Angola).": "This temporary address expired on {{date}} (Angola time).",
   "Este prazo refere-se ao endereço temporário. As autorizações de acesso têm prazos próprios.": "This period applies to the temporary address. Access permissions have their own validity periods.",
-  "Faça o registo quando estiver no local.": "Register when you are at the location.",
   "Fundamentação": "Reason",
   "Gerir endereço": "Manage address",
   "Gestão de endereços": "Address management",
@@ -115,5 +114,15 @@
   "Voltar aos meus endereços": "Back to my addresses",
   "Volte a entrar na Yamilook.": "Sign in to Yamilook again.",
   "Área administrativa": "Administration area",
-  "Área administrativa · Revisão de endereços": "Administration area · Address review"
+  "Área administrativa · Revisão de endereços": "Administration area · Address review",
+  "Escolher no mapa": "Choose on the map",
+  "Use a sua localização ou escolha o ponto no mapa.": "Use your location or choose a point on the map.",
+  "Mapa NJILA para escolher a localização": "NJILA map for choosing a location",
+  "Arraste o mapa ou toque num ponto para o colocar sob a mira.": "Drag the map or tap a point to bring it under the crosshair.",
+  "Não foi possível carregar o mapa. Experimente a outra vista.": "The map could not load. Try the other view.",
+  "A carregar o mapa…": "Loading map…",
+  "Aproxime o mapa para confirmar o ponto.": "Zoom in to confirm the point.",
+  "Escolha um ponto em Angola.": "Choose a point in Angola.",
+  "Cancelar": "Cancel",
+  "Confirmar este ponto": "Confirm this point"
 }
